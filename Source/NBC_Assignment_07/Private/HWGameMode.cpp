@@ -1,0 +1,10 @@
+// Fill out your copyright notice in the Description page of Project Settings.
+
+
+#include "HWGameMode.h"
+#include "HWPawn.h"
+
+AHWGameMode::AHWGameMode()
+{
+	DefaultPawnClass = AHWPawn::StaticClass();
+}
